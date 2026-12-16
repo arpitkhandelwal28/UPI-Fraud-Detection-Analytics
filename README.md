@@ -127,16 +127,25 @@ UPI-Fraud-Detection-Analytics/
 
 The [Business Requirements Document](data/UPI_Fraud_Detection_BRD.docx) describes the project objectives, scope, KPIs, requirements, assumptions, and acceptance criteria.
 
-## How to Explore This Project
+## 🧠 Skills Demonstrated
 
-1. Read the [dataset notes](data/README.md) and review the source dataset on Kaggle.
-2. Explore the end-to-end analysis in `notebooks/UPI_Fraud_Detection_EDA.ipynb`.
-3. Review and execute the SQL scripts in sequence: staging first, then the data warehouse.
-4. View the dashboard screenshots or download the PBIX report to explore the interactive report in Power BI Desktop.
+- Python data cleaning and manipulation
+- Exploratory Data Analysis
+- Data quality validation
+- SQL querying and analytical functions
+- SQL Server database development
+- Dimensional modelling and star schema
+- Data warehouse validation
+- Power BI dashboard development
+- DAX measures and KPI reporting
+- Business analysis and data storytelling
 
-## Author
+## 👨‍💻 Author
 
 **Arpit Khandelwal**
 
 - [GitHub](https://github.com/arpitkhandelwal28)
 
+---
+
+*Turning banking transaction data into meaningful risk and business insights through analytics.*
