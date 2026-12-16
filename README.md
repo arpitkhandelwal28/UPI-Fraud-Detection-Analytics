@@ -134,18 +134,9 @@ The [Business Requirements Document](data/UPI_Fraud_Detection_BRD.docx) describe
 3. Review and execute the SQL scripts in sequence: staging first, then the data warehouse.
 4. View the dashboard screenshots or download the PBIX report to explore the interactive report in Power BI Desktop.
 
-## Limitations & Responsible Interpretation
-
-- The dataset is a third-party Kaggle dataset; its underlying provenance and representativeness have not been independently verified.
-- The `is_fraud` values are dataset-provided labels and have not been independently validated.
-- Fraud-labelled transaction value is not necessarily confirmed financial loss or unrecovered loss.
-- The analysis is descriptive and identifies associations, not causal relationships.
-- This is an analytics portfolio project, not a deployed or production-ready fraud detection system.
-
 ## Author
 
 **Arpit Khandelwal**
 
-- [LinkedIn](https://linkedin.com/in/arpitkhandelwal28)
 - [GitHub](https://github.com/arpitkhandelwal28)
 
